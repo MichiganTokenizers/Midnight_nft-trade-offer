@@ -22,7 +22,7 @@
     "typecheck": "tsc -p tsconfig.json --noEmit"
   },
   "devDependencies": {
-    "@midnight-ntwrk/compact-runtime": "^0.14.0",
+    "@midnight-ntwrk/compact-runtime": "^0.15.0",
     "@eslint/eslintrc": "^3.3.3",
     "@eslint/js": "^10.0.1",
     "@typescript-eslint/eslint-plugin": "^8.54.0",
